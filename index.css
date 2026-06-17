@@ -1,0 +1,45 @@
+/* .card {
+  background-color: aqua;
+  padding: 10px;
+  border-radius: 25px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  background-color: blueviolet;
+  transform: scale(1.05);
+  border-radius: 10px;
+} */
+
+.hero {
+  background-color: aqua;
+  display: flex;
+  min-height: 300px;
+}
+.hero-section {
+  padding: 20px;
+  width: 50%;
+}
+.hero-image {
+  flex: 1;
+}
+.hero-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.hero-meta {
+  display: flex;
+}
+.middle {
+  padding: 10px;
+}
+.top {
+  padding: 10px;
+}
+.bottom {
+  padding: 10px;
+}
+.sub-section {
+  display: flex;
+}
